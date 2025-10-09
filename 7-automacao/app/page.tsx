@@ -20,8 +20,8 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero
-          title= { <>ChatBot <span className="text-primary">Sob Medida</span></> } // ALTERAR
-          subtitle="Automatize seu atendimento no WhatsApp, reduza respostas manuais e transforme conversas em vendas 24 horas por dia." // ALTERAR
+          title= { <>Agentes de IA<span className="text-primary"> Feitos para o Seu Negócio </span></> } // ALTERAR
+          subtitle="Automatize tarefas repetitivas, melhore seu atendimento e otimize processos com um agente de IA adaptado às necessidades do seu negócio." // ALTERAR
           ctaText="Veja Como Funciona" 
           ctaHref="#etapas"
           secondaryCtaText="Conheça a CT Junior"

@@ -117,10 +117,10 @@ export function StepsSection() {
           badgeColor="primary"
           title={
             <>
-              Como implantamos seu <span className="text-primary">ChatBot</span> no WhatsApp
+              Como implantamos seu <span className="text-primary">Agente</span> de IA
             </>
           }
-          description="Nosso processo é simples, guiado e transparente: em poucas etapas, você terá um atendente virtual pronto para agilizar seu atendimento e aumentar suas vendas."
+          description="Nosso processo é simples, guiado e transparente. Em poucas etapas, configuramos seu agente de IA sob medida para atender, automatizar tarefas e gerar resultados reais."
         />
 
         <div className="max-w-7xl mx-auto mt-12">

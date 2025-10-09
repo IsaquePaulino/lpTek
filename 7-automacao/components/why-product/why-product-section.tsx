@@ -16,10 +16,10 @@ export function WhyProductSection() {
           badgeColor="primary"
           title={
             <>
-              Por que ter um ChatBot no <span className="text-primary">WhatsApp</span>
+              Por que ter um <span className="text-primary">Agente de IA</span>
             </>
           }
-          description="Descubra como a automação no WhatsApp pode agilizar o atendimento, reduzir custos e aumentar as vendas da sua empresa."
+          description="Um agente de IA que se adapta ao seu negócio: automatiza desde o atendimento até tarefas internas, integra sistemas e reduz o trabalho manual para que sua equipe foque no que importa."
         />
 
         <div className="max-w-7xl mx-auto mt-12">

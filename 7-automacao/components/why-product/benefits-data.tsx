@@ -19,58 +19,58 @@ export interface BenefitData {
 
 export const benefits: BenefitData[] = [
   {
-    title: "Atendimento centralizado",
+    title: "Centralize tudo em um só lugar",
     description:
-      "Concentre todas as dúvidas no WhatsApp: preço, estoque e informações de produtos em um só canal.",
+      "O agente reúne dados de clientes, documentos e dúvidas em um ponto único, garantindo agilidade e consistência no atendimento e nos processos internos.",
     icon: <Layers className="h-8 w-8" />,
     variant: "primary",
   },
   {
-    title: "Fluxo de conversa otimizado",
+    title: "Converse como se fosse humano",
     description:
-      "O bot conduz o cliente de forma natural até a compra, sem perder etapas do atendimento.",
+      "Compreende contexto, mantém histórico e conduz clientes ou colaboradores em jornadas fluidas e personalizadas.",
     icon: <Repeat className="h-8 w-8" />,
     variant: "secondary",
   },
   {
-    title: "Eficiência no atendimento",
+    title: "Ganhe produtividade automaticamente",
     description:
-      "Aumente a produtividade da equipe ao deixar o bot cuidar das perguntas repetitivas.",
+      "Deixe o agente cuidar de perguntas frequentes, agendamentos, consultas de estoque ou leitura de documentos, liberando sua equipe para tarefas estratégicas.",
     icon: <Gauge className="h-8 w-8" />,
     variant: "primary",
   },
   {
-    title: "Respostas seguras",
+    title: "Segurança em cada resposta",
     description:
-      "Garanta que os clientes recebam informações corretas e confiáveis em qualquer horário.",
+      "O agente segue regras definidas pelo seu negócio e mantém os dados sempre protegidos, garantindo precisão e confiança nas interações.",
     icon: <LockKeyhole className="h-8 w-8" />,
     variant: "secondary",
   },
   {
-    title: "Ajustes simplificados",
+    title: "Flexível e fácil de adaptar",
     description:
-      "Atualize facilmente catálogo, preços e mensagens sem precisar de suporte técnico.",
+      "Atualize fluxos, mensagens ou regras de automação sem dor de cabeça. O agente é desenhado para se ajustar às mudanças do seu negócio.",
     icon: <Wrench className="h-8 w-8" />,
     variant: "primary",
   },
   {
-    title: "Sem complicação técnica",
+    title: "Cada negócio é único",
     description:
-      "O chatbot funciona direto no WhatsApp, sem necessidade de instalação ou infraestrutura extra.",
+      "A implantação é personalizada conforme a necessidade da sua empresa, garantindo que o agente se ajuste à sua realidade e ofereça o melhor desempenho possível.",
     icon: <Cloud className="h-8 w-8" />,
     variant: "secondary",
   },
   {
-    title: "Escalável para crescer",
+    title: "Escalável e sempre disponível",
     description:
-      "O bot acompanha o crescimento da sua empresa, atendendo cada vez mais clientes ao mesmo tempo.",
+      "Atenda mais clientes, processe mais dados e expanda processos sem perder desempenho — seu agente cresce junto com o seu negócio.",
     icon: <Rocket className="h-8 w-8" />,
     variant: "primary",
   },
   {
-    title: "Insights automáticos",
+    title: "Insights e suporte sempre à mão",
     description:
-      "Registre atendimentos em planilhas ou banco de dados e tome decisões com base em dados reais.",
+      "Além de gerar relatórios em tempo real e organizar informações, você conta com nossa equipe para suporte e manutenção sempre que necessário.",
     icon: <BarChart3 className="h-8 w-8" />,
     variant: "secondary",
   },

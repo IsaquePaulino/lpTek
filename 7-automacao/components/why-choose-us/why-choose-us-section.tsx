@@ -54,22 +54,22 @@ export function WhyChooseUsSection() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12 max-w-6xl mx-auto">
           <FeatureCard
             icon={<UserCheckIcon />}
-            title="Personalização do Bot"
-            description="Adaptamos o chatbot ao seu segmento — seja loja, clínica ou escritório — para responder exatamente às perguntas dos seus clientes."
+            title="Personalização do Agente"
+            description="Configuramos a IA de acordo com o seu segmento — loja, clínica, escritório ou indústria — para que ela responda exatamente às necessidades dos seus clientes e processos."
             delay={0}
             color="text-primary"
           />
           <FeatureCard
             icon={<DollarIcon />}
             title="Investimento acessível"
-            description="Plano direto: R$ 2.000 de implantação + R$ 500/mês. Um custo baixo comparado ao retorno em tempo economizado e vendas aceleradas."
+            description="Plano transparente: implantação a partir de R$ 2.000 + mensalidade de R$ 500. Um custo baixo frente ao tempo economizado e às vendas que o agente ajuda a gerar."
             delay={1}
             color="text-secondary"
           />
           <FeatureCard
             icon={<CpuIcon />}
-            title="Automação inteligente"
-            description="Usamos tecnologias atuais para criar bots rápidos, escaláveis e prontos para evoluir junto com a sua empresa."
+            title="Tecnologia que evolui junto com você"
+            description="Utilizamos IA de ponta para criar soluções rápidas, seguras e escaláveis, que podem ser ajustadas e melhoradas continuamente conforme sua empresa cresce."
             delay={2}
             color="text-primary"
           />

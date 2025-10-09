@@ -238,7 +238,7 @@ export function ContactForm({
             id="message"
             value={formData.message}
             onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-            placeholder="Descreva sua empresa e o que espera do chatbot: quais produtos/serviços oferece, como é o atendimento atual e quais tarefas você gostaria de automatizar (estoque, preços, catálogo, agendamento etc.)."
+            placeholder="Descreva sua empresa e o que espera do agente de IA: quais processos ou tarefas gostaria de automatizar (ex.: leitura de documentos, atendimento, integrações, agendamentos etc.) e quais resultados espera alcançar."
             className={`min-h-[150px] ${inputTextColor} ${inputBgColor} ${inputBorderColor} focus-visible:ring-${inputFocusRingColor}`}
             error={errors.message}
           />

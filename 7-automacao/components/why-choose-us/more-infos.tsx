@@ -26,14 +26,14 @@ export function MoreInfos() {
 
       {/* ---------- Texto & CTA ---------- */}
       <h3 className="mb-2 max-w-3xl font-semibold text-white lg:text-lg">
-        Pronto para acelerar seu WhatsApp?
+        Quer transformar tarefas repetitivas em resultados?
       </h3>
       <p className="mb-8 max-w-3xl text-gray-300 dark:text-muted-foreground lg:text-lg">
-        Coloque um pré-atendente digital no seu negócio. Entre em contato e descubra como o chatbot pode responder clientes automaticamente e aumentar suas vendas.
+        Um agente de IA pode atender clientes, ler documentos, organizar dados e muito mais. Fale com a gente e veja como implementar no seu negócio.
       </p>
       <div className="flex w-full flex-col gap-2 sm:flex-row sm:justify-center">
         <Button className="w-full bg-primary text-white hover:bg-primary/90 sm:w-auto" href="#contato">
-          Contratar o Bot agora
+          Quero meu agente de IA
         </Button>
       </div>
     </div>
